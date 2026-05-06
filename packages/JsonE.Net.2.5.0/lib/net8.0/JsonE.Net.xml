@@ -1,0 +1,310 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>JsonE.Net</name>
+    </assembly>
+    <members>
+        <member name="T:Json.JsonE.BuiltInException">
+            <summary>
+            Thrown from <see cref="M:Json.JsonE.JsonE.Evaluate(System.Text.Json.Nodes.JsonNode,System.Text.Json.Nodes.JsonNode)"/> when a built-in function cannot be evaluated.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.BuiltInException.#ctor(System.String)">
+            <summary>
+            Creates a new instance of <see cref="T:Json.JsonE.BuiltInException"/>.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="T:Json.JsonE.ContextAccessor">
+            <summary>
+            Represents a property.  Used for retrieving data from the context.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.ContextAccessor.ToString">
+            <summary>Returns a string that represents the current object.</summary>
+            <returns>A string that represents the current object.</returns>
+        </member>
+        <member name="M:Json.JsonE.ContextAccessor.op_Implicit(System.String)~Json.JsonE.ContextAccessor">
+            <summary>
+            Implicitly converts a string into a <see cref="T:Json.JsonE.ContextAccessor"/>
+            by using <see cref="M:Json.JsonE.ContextAccessor.TryParse(System.ReadOnlySpan{System.Char},System.Int32@,Json.JsonE.ContextAccessor@)"/>
+            </summary>
+            <param name="name"></param>
+        </member>
+        <member name="T:Json.JsonE.EvaluationContext">
+            <summary>
+            Provides context data for JSON-e evaluation.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.EvaluationContext.Push(System.Text.Json.Nodes.JsonObject)">
+            <summary>
+            Adds or overrides context data.
+            </summary>
+            <param name="newContext"></param>
+        </member>
+        <member name="M:Json.JsonE.EvaluationContext.Pop">
+            <summary>
+            Removes the previous context data.  Call only if you've explicitly added context data with <see cref="M:Json.JsonE.EvaluationContext.Push(System.Text.Json.Nodes.JsonObject)"/>
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Json.JsonE.EvaluationContext.Find(Json.JsonE.ContextAccessor)">
+            <summary>
+            Finds data within the context.
+            </summary>
+            <param name="identifier">An accessor.</param>
+            <returns>The value, if it exists.</returns>
+            <exception cref="T:Json.JsonE.InterpreterException">Thrown if the context doesn't contain the indicated property.</exception>
+        </member>
+        <member name="M:Json.JsonE.EvaluationContext.IsDefined(Json.JsonE.ContextAccessor)">
+            <summary>
+            Checks data for a given property.
+            </summary>
+            <param name="identifier">An accessor.</param>
+            <returns>true if the value exists in the context; otherwise false.</returns>
+        </member>
+        <member name="T:Json.JsonE.FunctionDefinition">
+            <summary>
+            Serves as a base type for JSON-e functions.  Use <see cref="T:Json.JsonE.JsonFunction"/> to create custom functions.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.FunctionDefinition.op_Implicit(Json.JsonE.FunctionDefinition)~System.Text.Json.Nodes.JsonNode">
+            <summary>
+            Implicitly converts a <see cref="T:Json.JsonE.FunctionDefinition"/> into a <see cref="T:System.Text.Json.Nodes.JsonNode"/>.
+            </summary>
+            <param name="func">The function.</param>
+        </member>
+        <member name="T:Json.JsonE.InterpreterException">
+            <summary>
+            Thrown from <see cref="M:Json.JsonE.JsonE.Evaluate(System.Text.Json.Nodes.JsonNode,System.Text.Json.Nodes.JsonNode)"/> when a template cannot be evaluated.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.InterpreterException.#ctor(System.String)">
+            <summary>
+            Creates a new instance of <see cref="T:Json.JsonE.InterpreterException"/>.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="T:Json.JsonE.JsonE">
+            <summary>
+            Models a JSON-e template.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.JsonE.Evaluate(System.Text.Json.Nodes.JsonNode,System.Text.Json.Nodes.JsonNode)">
+            <summary>
+            Evaluates the template against a JSON value context.
+            </summary>
+            <param name="template"></param>
+            <param name="context">The JSON value context</param>
+            <returns>A new JSON value result.</returns>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.Decimal">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.ExpressionNode">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.JsonExpression">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.FunctionDefinition">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.SortedDictionaryStringJsonNode">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.JsonNode">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.String">
+            <summary>
+            Defines the source generated JSON serialization contract metadata for a given type.
+            </summary>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.Default">
+            <summary>
+            The default <see cref="T:System.Text.Json.Serialization.JsonSerializerContext"/> associated with a default <see cref="T:System.Text.Json.JsonSerializerOptions"/> instance.
+            </summary>
+        </member>
+        <member name="P:Json.JsonE.JsonESerializerContext.GeneratedSerializerOptions">
+            <summary>
+            The source-generated options associated with this context.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.JsonESerializerContext.#ctor">
+            <inheritdoc/>
+        </member>
+        <member name="M:Json.JsonE.JsonESerializerContext.#ctor(System.Text.Json.JsonSerializerOptions)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Json.JsonE.JsonESerializerContext.GetTypeInfo(System.Type)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Json.JsonE.JsonEException">
+            <summary>
+            Thrown when something goes wrong during a JSON-e evaluation.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.JsonEException.#ctor(System.String)">
+            <summary>
+            Initializes a new <see cref="T:Json.JsonE.JsonEException"/>.
+            </summary>
+            <param name="message">The message that describes the error.</param>
+        </member>
+        <member name="T:Json.JsonE.JsonFunctionDelegate">
+            <summary>
+            Defines a signature for custom JSON-e functions.
+            </summary>
+            <param name="arguments"></param>
+            <param name="context"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Json.JsonE.JsonFunction">
+            <summary>
+            Serves as a <see cref="T:System.Text.Json.Nodes.JsonNode"/>-compatible wrapper for a custom JSON-e function.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.JsonFunction.Create(Json.JsonE.JsonFunctionDelegate)">
+            <summary>
+            Creates a new <see cref="T:Json.JsonE.JsonFunction"/>.
+            </summary>
+            <param name="function"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Json.JsonE.SyntaxException">
+            <summary>
+            Thrown from <see cref="M:Json.JsonE.JsonE.Evaluate(System.Text.Json.Nodes.JsonNode,System.Text.Json.Nodes.JsonNode)"/> when an expression contains invalid syntax.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.SyntaxException.#ctor(System.String)">
+            <summary>
+            Creates a new instance of <see cref="T:Json.JsonE.SyntaxException"/>.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="T:Json.JsonE.TemplateException">
+            <summary>
+            Thrown from <see cref="M:Json.JsonE.JsonE.Evaluate(System.Text.Json.Nodes.JsonNode,System.Text.Json.Nodes.JsonNode)"/> when a template is invalid.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.TemplateException.#ctor(System.String)">
+            <summary>
+            Creates a new instance of <see cref="T:Json.JsonE.TemplateException"/>.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="T:Json.JsonE.TypeException">
+            <summary>
+            Thrown from <see cref="M:Json.JsonE.JsonE.Evaluate(System.Text.Json.Nodes.JsonNode,System.Text.Json.Nodes.JsonNode)"/> when ???.
+            </summary>
+        </member>
+        <member name="M:Json.JsonE.TypeException.#ctor(System.String)">
+            <summary>
+            Creates a new instance of <see cref="T:Json.JsonE.TemplateException"/>.
+            </summary>
+            <param name="message">The error message.</param>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.OverloadResolutionPriorityAttribute">
+            <summary>
+            Specifies the priority of a member in overload resolution. When unspecified, the default priority is 0.
+            </summary>
+        </member>
+        <member name="M:System.Runtime.CompilerServices.OverloadResolutionPriorityAttribute.#ctor(System.Int32)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Runtime.CompilerServices.OverloadResolutionPriorityAttribute"/> class.
+            </summary>
+            <param name="priority">The priority of the attributed member. Higher numbers are prioritized, lower numbers are deprioritized. 0 is the default if no attribute is present.</param>
+        </member>
+        <member name="P:System.Runtime.CompilerServices.OverloadResolutionPriorityAttribute.Priority">
+            <summary>
+            The priority of the member.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.CompilerServices.ParamCollectionAttribute">
+            <summary>
+            Indicates that a method will allow a variable number of arguments in its invocation.
+            </summary>
+        </member>
+        <member name="T:System.Runtime.InteropServices.WasmImportLinkageAttribute">
+            <summary>
+            Specifies that the P/Invoke marked with this attribute should be linked in as a WASM import.
+            </summary>
+            <remarks>
+            See https://webassembly.github.io/spec/core/syntax/modules.html#imports.
+            </remarks>
+        </member>
+        <member name="M:System.Runtime.InteropServices.WasmImportLinkageAttribute.#ctor">
+            <summary>
+            Instance constructor.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.FeatureGuardAttribute">
+            <summary>
+            Indicates that the specified public static boolean get-only property
+            guards access to the specified feature.
+            </summary>
+            <remarks>
+            Analyzers can use this to prevent warnings on calls to code that is
+            annotated as requiring that feature, when the callsite is guarded by a
+            call to the property.
+            </remarks>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.FeatureGuardAttribute.#ctor(System.Type)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Diagnostics.CodeAnalysis.FeatureGuardAttribute"/> class
+            with the specified feature type.
+            </summary>
+            <param name="featureType">
+            The type that represents the feature guarded by the property.
+            </param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.FeatureGuardAttribute.FeatureType">
+            <summary>
+            The type that represents the feature guarded by the property.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.CodeAnalysis.FeatureSwitchDefinitionAttribute">
+            <summary>
+            Indicates that the specified public static boolean get-only property
+            corresponds to the feature switch specified by name.
+            </summary>
+            <remarks>
+            IL rewriters and compilers can use this to substitute the return value
+            of the specified property with the value of the feature switch.
+            </remarks>
+        </member>
+        <member name="M:System.Diagnostics.CodeAnalysis.FeatureSwitchDefinitionAttribute.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:System.Diagnostics.CodeAnalysis.FeatureSwitchDefinitionAttribute"/> class
+            with the specified feature switch name.
+            </summary>
+            <param name="switchName">
+            The name of the feature switch that provides the value for the specified property.
+            </param>
+        </member>
+        <member name="P:System.Diagnostics.CodeAnalysis.FeatureSwitchDefinitionAttribute.SwitchName">
+            <summary>
+            The name of the feature switch that provides the value for the specified property.
+            </summary>
+        </member>
+        <member name="T:System.Diagnostics.DebuggerDisableUserUnhandledExceptionsAttribute">
+            <summary>
+            If a .NET Debugger is attached which supports the Debugger.BreakForUserUnhandledException(Exception) API,
+            this attribute will prevent the debugger from breaking on user-unhandled exceptions when the
+            exception is caught by a method with this attribute, unless BreakForUserUnhandledException is called.
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1225AA5F-4397-4F6C-BD46-75D6C41913DA}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\nikol\\source\\repos\\consoleapp1\\consoleapp1\\txtview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1225AA5F-4397-4F6C-BD46-75D6C41913DA}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\txtview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1225AA5F-4397-4F6C-BD46-75D6C41913DA}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\nikol\\source\\repos\\consoleapp1\\consoleapp1\\iview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1225AA5F-4397-4F6C-BD46-75D6C41913DA}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\iview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B0141C8-D8DB-42A2-86A5-6C4107F9D6F7}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\nikol\\source\\repos\\consoleapp1\\unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B0141C8-D8DB-42A2-86A5-6C4107F9D6F7}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1225AA5F-4397-4F6C-BD46-75D6C41913DA}|ConsoleApp1\\ConsoleApp1.csproj|C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1225AA5F-4397-4F6C-BD46-75D6C41913DA}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TxtView.cs",
+              "DocumentMoniker": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\ConsoleApp1\\TxtView.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\TxtView.cs",
+              "ToolTip": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\ConsoleApp1\\TxtView.cs",
+              "RelativeToolTip": "ConsoleApp1\\TxtView.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T19:58:19.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IView.cs",
+              "DocumentMoniker": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\ConsoleApp1\\IView.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\IView.cs",
+              "ToolTip": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\ConsoleApp1\\IView.cs",
+              "RelativeToolTip": "ConsoleApp1\\IView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T19:53:54.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAqwBQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T21:47:25.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\nikol\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T21:42:26.484Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 7,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Discounts": {
+    "Regular": 0.05,
+    "SpecialOffer": 0.15,
+    "Sale": 0.01
+  },
+  "Bonuses": {
+    "Regular": 0.02,
+    "SpecialOffer": 0.1,
+    "Sale": 0.01
+  }
+}
